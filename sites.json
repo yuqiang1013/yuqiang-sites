@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-24",
  "stats": {
-  "sites": 75,
-  "cf": 58,
-  "gh": 58,
-  "dual": 41,
-  "pages": 9252
+  "sites": 76,
+  "cf": 59,
+  "gh": 59,
+  "dual": 42,
+  "pages": 9292
  },
  "cats": [
   {
@@ -14,6 +14,17 @@
    "sub": "CONTENT HUB",
    "note": "内容体量最大的几个站，是站群的内容底座，也是被 AI 引用最多的一批。",
    "items": [
+    {
+     "name": "yuqiang-dianziqianming",
+     "short": "电子签诉讼",
+     "desc": "电子签名诉讼研究所：28 篇电子签名/电子合同诉讼实务，7 个板块，含法条索引与常见问答。",
+     "cf": "https://yuqiang-dianziqianming.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-dianziqianming/",
+     "pages": 40,
+     "status": 200,
+     "last": "刚刚更新",
+     "domain": ""
+    },
     {
      "name": "yuqiang-zaishen-zhiku",
      "short": "法律文献库",
