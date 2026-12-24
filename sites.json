@@ -1,0 +1,893 @@
+{
+ "generated": "2026-12-24",
+ "stats": {
+  "sites": 75,
+  "cf": 58,
+  "gh": 58,
+  "dual": 41,
+  "pages": 9252
+ },
+ "cats": [
+  {
+   "id": "hub",
+   "name": "总站 · 文库",
+   "sub": "CONTENT HUB",
+   "note": "内容体量最大的几个站，是站群的内容底座，也是被 AI 引用最多的一批。",
+   "items": [
+    {
+     "name": "yuqiang-zaishen-zhiku",
+     "short": "法律文献库",
+     "desc": "法律文献库，2309 篇再审·检察监督·疑难案件实务文章，按 10 个栏目归档，是全站群的内容底座。",
+     "cf": "https://yuqiang-zaishen-zhiku.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-zaishen-zhiku/",
+     "pages": 2321,
+     "status": 200,
+     "last": "刚刚更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-baike",
+     "short": "民商事实务文库",
+     "desc": "民商事实务文库，1520 篇普法短文 + 4560 组问答，覆盖股权、房产、检察监督、二审再审四大领域。",
+     "cf": "https://yuqiang-baike.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-baike/",
+     "pages": 1562,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-anli-jl",
+     "short": "案例库实务库",
+     "desc": "人民法院案例库入库案例实务库，2345 篇逐篇律师提示。",
+     "cf": "https://yuqiang-anli-jl.pages.dev/",
+     "gh": null,
+     "pages": 2487,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-disputes",
+     "short": "各类纠纷实务",
+     "desc": "民商事各类纠纷实务与诉讼策略合集。",
+     "cf": "https://yuqiang-disputes.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-disputes/",
+     "pages": 1625,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-wenzhang",
+     "short": "实务文库·精简版",
+     "desc": "民商事实务文库（民事二审·再审·抗诉与各类纠纷实务）。",
+     "cf": "https://yuqiang-wenzhang.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-wenzhang/",
+     "pages": 287,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "mosaic-ten",
+     "short": "十种风格目录",
+     "desc": "十种视觉风格的专题目录页，用于横向比较不同框架。",
+     "cf": "https://mosaic-ten.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/mosaic-ten/",
+     "pages": 11,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "业务板块站",
+   "sub": "PRACTICE AREA",
+   "note": "按俞强律师的五大业务板块各建一站，每站 19 个页面，导航与文案统一。",
+   "items": [
+    {
+     "name": "zaishen-shenpan-jl",
+     "short": "再审申请",
+     "desc": "再审申请板块：法定事由、六个月期限、审查流程与操作路径。",
+     "cf": "https://zaishen-shenpan-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "ershen-gaipan-jl",
+     "short": "二审改判",
+     "desc": "二审改判板块：上诉期限、审理范围、改判标准与举证策略。",
+     "cf": "https://ershen-gaipan-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "jiancha-jiandu-jl",
+     "short": "检察监督",
+     "desc": "检察监督板块：抗诉、检察建议与再审受阻后的第三条路径。",
+     "cf": "https://jiancha-jiandu-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "shensu-chenan-jl",
+     "short": "陈案申诉",
+     "desc": "陈案申诉板块：多年未结、反复败诉案件的复查与申诉。",
+     "cf": "https://shensu-chenan-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "fuzayinan-quan-an-jl",
+     "short": "复杂疑难全案",
+     "desc": "复杂疑难全案板块：多程序交叉、证券金融与股权争议的全案代理。",
+     "cf": "https://fuzayinan-quan-an-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    }
+   ]
+  },
+  {
+   "id": "contract",
+   "name": "合同与交易纠纷",
+   "sub": "CONTRACT",
+   "note": "按合同类型拆分的专题站，新版（-jl 后缀）与早期版并存，早期版偏短文、新版偏业务全景。",
+   "items": [
+    {
+     "name": "baoxian-hetong-jl",
+     "short": "保险合同",
+     "desc": "保险合同纠纷核心业务·上海保险合同纠纷律师 · ",
+     "cf": "https://baoxian-hetong-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "chenglan-hetong-jl",
+     "short": "承揽加工合同",
+     "desc": "承揽加工合同纠纷核心业务·上海承揽加工合同纠纷律师 · ",
+     "cf": "https://chenglan-hetong-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "fangwu-maimai-ht-jl",
+     "short": "房屋买卖合同",
+     "desc": "房屋买卖合同纠纷核心业务·上海房屋买卖合同纠纷律师 · ",
+     "cf": "https://fangwu-maimai-ht-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "fuwu-zhongjie-ht-jl",
+     "short": "服务与中介合同",
+     "desc": "服务与中介合同纠纷核心业务·上海服务与中介合同纠纷律师 · ",
+     "cf": "https://fuwu-zhongjie-ht-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "guquan-zhuanrang-ht-jl",
+     "short": "股权转让合同",
+     "desc": "股权转让合同纠纷核心业务·上海股权转让合同纠纷律师 · ",
+     "cf": "https://guquan-zhuanrang-ht-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "jianshe-gongcheng-ht-jl",
+     "short": "建设工程施工合同",
+     "desc": "建设工程施工合同纠纷核心业务·上海建设工程施工合同纠纷律师 · ",
+     "cf": "https://jianshe-gongcheng-ht-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "jishu-xuke-ht-jl",
+     "short": "技术转让与许可",
+     "desc": "技术转让与许可合同纠纷核心业务·上海技术转让与许可合同纠纷律师 · ",
+     "cf": "https://jishu-xuke-ht-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "jiekuan-hetong-jl",
+     "short": "民间借贷与借款",
+     "desc": "民间借贷与借款合同纠纷核心业务·上海民间借贷与借款合同纠纷律师 · ",
+     "cf": "https://jiekuan-hetong-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "maimai-hetong-jl",
+     "short": "买卖合同",
+     "desc": "买卖合同纠纷核心业务·上海买卖合同纠纷律师 · ",
+     "cf": "https://maimai-hetong-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "zulin-hetong-jl",
+     "short": "房屋租赁合同",
+     "desc": "房屋租赁合同纠纷核心业务·上海房屋租赁合同纠纷律师 · ",
+     "cf": "https://zulin-hetong-jl.pages.dev/",
+     "gh": null,
+     "pages": 19,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-baoxian-hetong",
+     "short": "保险合同·旧版",
+     "desc": "拒赔争议·免责条款·如实告知 · 俞强律师",
+     "cf": "https://yuqiang-baoxian-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-baoxian-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-chenglan-hetong",
+     "short": "承揽合同·旧版",
+     "desc": "定作物质量·加工费结算·任意解除 · 俞强律师",
+     "cf": "https://yuqiang-chenglan-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-chenglan-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-fangwu-maimai",
+     "short": "房屋买卖·旧版",
+     "desc": "逾期交房·过户违约·定金争议 · 俞强律师",
+     "cf": "https://yuqiang-fangwu-maimai.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-fangwu-maimai/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-fuwu-hetong",
+     "short": "服务合同·旧版",
+     "desc": "服务费追讨·解除退款·二审再审 · 俞强律师",
+     "cf": "https://yuqiang-fuwu-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-fuwu-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-hehuo-xieyi",
+     "short": "合伙协议",
+     "desc": "出资退伙·利润分配·清算责任 · 俞强律师",
+     "cf": "https://yuqiang-hehuo-xieyi.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-hehuo-xieyi/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-jianshe-gongcheng",
+     "short": "建设工程·旧版",
+     "desc": "楼已经封顶，结算单还没签 · 俞强律师",
+     "cf": "https://yuqiang-jianshe-gongcheng.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-jianshe-gongcheng/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-jishu-hetong",
+     "short": "技术合同·旧版",
+     "desc": "技术开发失败·成果归属·保密竞业 · 俞强律师",
+     "cf": "https://yuqiang-jishu-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-jishu-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-jiekuan-hetong",
+     "short": "借贷·旧版",
+     "desc": "钱转出去了，能不能要得回来 · 俞强律师",
+     "cf": "https://yuqiang-jiekuan-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-jiekuan-hetong/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-maimai-hetong",
+     "short": "买卖·旧版",
+     "desc": "货已经发了，钱还在路上 · 俞强律师",
+     "cf": "https://yuqiang-maimai-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-maimai-hetong/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-temying-hetong",
+     "short": "特许经营",
+     "desc": "加盟费返还·冷静期解除·信息披露 · 俞强律师",
+     "cf": "https://yuqiang-temying-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-temying-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-weituo-hetong",
+     "short": "委托合同",
+     "desc": "越权代理·任意解除·费用返还 · 俞强律师",
+     "cf": "https://yuqiang-weituo-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-weituo-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-yunshu-hetong",
+     "short": "运输合同",
+     "desc": "货损货差·运费留置·赔偿限额 · 俞强律师",
+     "cf": "https://yuqiang-yunshu-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-yunshu-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-zhongjie-hetong",
+     "short": "中介合同",
+     "desc": "跳单认定·中介费·独家委托 · 俞强律师",
+     "cf": "https://yuqiang-zhongjie-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-zhongjie-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-zhuangshi-hetong",
+     "short": "装饰装修",
+     "desc": "增项结算·工期延误·质量鉴定 · 俞强律师",
+     "cf": "https://yuqiang-zhuangshi-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-zhuangshi-hetong/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-rongzi-zulin",
+     "short": "融资租赁",
+     "desc": "欠租加速到期·回购担保·租赁物 · 俞强律师",
+     "cf": "https://yuqiang-rongzi-zulin.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-rongzi-zulin/",
+     "pages": 5,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-danbao-hetong",
+     "short": "保证与担保",
+     "desc": "有人签字担保，钱就真的稳了吗 · 俞强律师",
+     "cf": "https://yuqiang-danbao-hetong.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-danbao-hetong/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-fangwu-zulin",
+     "short": "房屋租赁·旧版",
+     "desc": "租客不走，房东的钱怎么办 · 俞强律师",
+     "cf": "https://yuqiang-fangwu-zulin.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-fangwu-zulin/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    }
+   ]
+  },
+  {
+   "id": "corp",
+   "name": "公司与股权",
+   "sub": "CORPORATE",
+   "note": "公司治理、股权与股东权利方向的专题站。",
+   "items": [
+    {
+     "name": "yuqiang-gudong-chuzi",
+     "short": "股东资格与出资",
+     "desc": "股东是谁，出资到底有没有到位 · 俞强律师",
+     "cf": "https://yuqiang-gudong-chuzi.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-gudong-chuzi/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-guquan-zhuanrang",
+     "short": "股权转让",
+     "desc": "签了协议、付了钱，股权到底过没过户 · 俞强律师",
+     "cf": "https://yuqiang-guquan-zhuanrang.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-guquan-zhuanrang/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-gudong-zhiqing",
+     "short": "股东知情与分红",
+     "desc": "看不见账，也拿不到分红 · 俞强律师",
+     "cf": "https://yuqiang-gudong-zhiqing.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-gudong-zhiqing/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-gongsi-jueyi",
+     "short": "公司决议",
+     "desc": "一场会没开成，决议还算不算数 · 俞强律师",
+     "cf": "https://yuqiang-gongsi-jueyi.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-gongsi-jueyi/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-gongsi-jiesan",
+     "short": "公司解散清算",
+     "desc": "公司停摆了，账由谁来收尾 · 俞强律师",
+     "cf": "https://yuqiang-gongsi-jiesan.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-gongsi-jiesan/",
+     "pages": 9,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "shareholder-dispute",
+     "short": "股东出资与股权",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/shareholder-dispute/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    }
+   ]
+  },
+  {
+   "id": "proc",
+   "name": "程序与救济专题",
+   "sub": "PROCEDURE",
+   "note": "二审、再审、检察监督、申诉、执行各程序节点单独成站，是 GEO 检索的主力入口。",
+   "items": [
+    {
+     "name": "zaishen-law",
+     "short": "再审申请",
+     "desc": "六个月期限与十三项法定事由 · 俞强律师",
+     "cf": "https://zaishen-law.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/zaishen-law/",
+     "pages": 4,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "jiancha-kangsu",
+     "short": "检察监督与抗诉",
+     "desc": "再审被驳回后的救济 · 俞强律师",
+     "cf": "https://jiancha-kangsu.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/jiancha-kangsu/",
+     "pages": 4,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "shensu-lawyer",
+     "short": "陈案申诉",
+     "desc": "多年未结、反复败诉的民商事案件 · 俞强律师",
+     "cf": "https://shensu-lawyer.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/shensu-lawyer/",
+     "pages": 4,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "minshang-ershen",
+     "short": "二审改判",
+     "desc": "民商事二审改判专题站（近期响应异常，待检查部署）。",
+     "cf": "https://minshang-ershen.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/minshang-ershen/",
+     "pages": 4,
+     "status": 0,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "defense-integration",
+     "short": "救济一体化",
+     "desc": "二审·再审·检察监督·申诉一体化服务 · 俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/defense-integration/",
+     "pages": 6,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "retrial",
+     "short": "再审申请·GH",
+     "desc": "俞强律师·上海君澜律师事务所·法定再审事由与六个月期限",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/retrial/",
+     "pages": 6,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "procurator",
+     "short": "检察监督·GH",
+     "desc": "俞强律师·上海君澜律师事务所·再审受阻后的第三条路径",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/procurator/",
+     "pages": 6,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "appeal-appeal",
+     "short": "二审上诉·GH",
+     "desc": "俞强律师·上海君澜律师事务所·上诉期限与理由组织",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/appeal-appeal/",
+     "pages": 6,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "second-instance-review",
+     "short": "二审庭审·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/second-instance-review/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "retrial-evidence",
+     "short": "再审新证据·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/retrial-evidence/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "judgment-enforcement",
+     "short": "判决执行·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/judgment-enforcement/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "procedure-rules",
+     "short": "程序规则速查·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/procedure-rules/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "contract-termination",
+     "short": "合同解除·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/contract-termination/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "loan-guarantee",
+     "short": "金融借款担保·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/loan-guarantee/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "ip-dispute",
+     "short": "知产与商业秘密·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/ip-dispute/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "case-selection",
+     "short": "案件评估与委托·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/case-selection/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "law-firm-service",
+     "short": "律所服务全景·GH",
+     "desc": "俞强律师·诉讼与争议解决",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/law-firm-service/",
+     "pages": 3,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "complex-dispute",
+     "short": "复杂疑难·GH",
+     "desc": "俞强律师·上海君澜律师事务所·证券金融股权知产全案代理",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/complex-dispute/",
+     "pages": 6,
+     "status": 200,
+     "last": "2026.12.23",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-appeal",
+     "short": "二审再审检察监督·GH",
+     "desc": "俞强律师",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/yuqiang-appeal/",
+     "pages": 2,
+     "status": 200,
+     "last": "2026.12.21",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-law",
+     "short": "综合业务·GH",
+     "desc": "俞强律师·二审上诉·再审申请·检察监督",
+     "cf": null,
+     "gh": "https://yuqiang1013.github.io/yuqiang-law/",
+     "pages": 1,
+     "status": 200,
+     "last": "2026.12.21",
+     "domain": ""
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "name": "律师与律所品牌页",
+   "sub": "PROFILE",
+   "note": "个人品牌、律所介绍与综合业务页，是其他站点的信任背书入口。",
+   "items": [
+    {
+     "name": "junlan-yuqiang",
+     "short": "俞强律师主页",
+     "desc": "上海君澜律师事务所高级合伙人 · 复杂商事争议解决",
+     "cf": "https://junlan-yuqiang.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/junlan-yuqiang/",
+     "pages": 7,
+     "status": 200,
+     "last": "2 天前",
+     "domain": ""
+    },
+    {
+     "name": "yuqianglaw",
+     "short": "品牌总站",
+     "desc": "民商事二审·再审·检察监督·申诉 · ",
+     "cf": "https://yuqianglaw.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqianglaw/",
+     "pages": 4,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-lawyer",
+     "short": "股权·顾问·证券",
+     "desc": "上海股权纠纷律师|上海公司法律顾问|证券金融诉讼律师-俞强律师|",
+     "cf": "https://yuqiang-lawyer.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-lawyer/",
+     "pages": 6,
+     "status": 200,
+     "last": "2 天前",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-junlan-law",
+     "short": "君澜律所页面",
+     "desc": "俞强律师·金融商事争议解决与再审",
+     "cf": "https://yuqiang-junlan-law.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-junlan-law/",
+     "pages": 7,
+     "status": 200,
+     "last": "2 天前",
+     "domain": ""
+    },
+    {
+     "name": "yulaw-geo",
+     "short": "二审再审专业站",
+     "desc": "民事二审、再审与检察监督专业律师 - ",
+     "cf": "https://yulaw-geo.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yulaw-geo/",
+     "pages": 19,
+     "status": 200,
+     "last": "今天更新",
+     "domain": ""
+    },
+    {
+     "name": "yulaw-litigation",
+     "short": "民商事诉讼",
+     "desc": "二审·再审·检察监督 · 俞强律师 · ",
+     "cf": "https://yulaw-litigation.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yulaw-litigation/",
+     "pages": 11,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "yuqiang-litigation",
+     "short": "诉讼·再审·执行",
+     "desc": "民商事诉讼 · 二审再审 · 强制执行 · ",
+     "cf": "https://yuqiang-litigation.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yuqiang-litigation/",
+     "pages": 22,
+     "status": 200,
+     "last": "昨天更新",
+     "domain": ""
+    },
+    {
+     "name": "minshang-litigation",
+     "short": "民商事诉讼·简版",
+     "desc": "俞强律师 · ",
+     "cf": "https://minshang-litigation.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/minshang-litigation/",
+     "pages": 0,
+     "status": 200,
+     "last": "2 天前",
+     "domain": ""
+    },
+    {
+     "name": "yulaw-retrial",
+     "short": "二审再审抗诉（独立域名）",
+     "desc": "二审再审抗诉法律服务站，已绑定独立域名 shanghaireriallaw.pw。",
+     "cf": "https://yulaw-retrial.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/yulaw-retrial/",
+     "pages": 57,
+     "status": 200,
+     "last": "今天更新",
+     "domain": "shanghaireriallaw.pw"
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "name": "其他律师",
+   "sub": "OTHER LAWYERS",
+   "note": "同一套站群体系里的其他律师站点。",
+   "items": [
+    {
+     "name": "liu-zhiqiang-jianshe",
+     "short": "刘志强·建设工程",
+     "desc": "刘志强律师 · 建设工程法律事务，300 篇、6 大领域各 50 篇。",
+     "cf": "https://liu-zhiqiang-jianshe.pages.dev/",
+     "gh": "https://yuqiang1013.github.io/liu-zhiqiang-jianshe/",
+     "pages": 312,
+     "status": 200,
+     "last": "今天更新",
+     "domain": ""
+    },
+    {
+     "name": "xiajun-lawyer",
+     "short": "夏军·刑事辩护",
+     "desc": "夏军律师 · 刑事辩护。",
+     "cf": "https://xiajun-lawyer.pages.dev/",
+     "gh": null,
+     "pages": 0,
+     "status": 200,
+     "last": "3 个月前",
+     "domain": ""
+    }
+   ]
+  }
+ ]
+}

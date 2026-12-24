@@ -1,0 +1,110 @@
+# 俞强律师站群导航
+
+> 上海君澜律师事务所俞强律师全部独立站的统一入口：75 个站点、Cloudflare Pages 与 GitHub Pages 双端地址、每站篇数与更新状态，一处维护，一站直达。
+
+俞强律师 · 上海君澜律师事务所 · 139-1804-3509
+
+站点总数：75（Cloudflare Pages 58 个 / GitHub Pages 58 个，双端 41 个），可抓取页面合计约 9252 个。
+本页是全站群的唯一入口，按业务分类列出每个站点的主地址（Cloudflare Pages）与镜像地址（GitHub Pages）。
+
+## 总站 · 文库
+
+- [法律文献库](https://yuqiang-zaishen-zhiku.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-zaishen-zhiku/ ｜2321 页 ｜法律文献库，2309 篇再审·检察监督·疑难案件实务文章，按 10 个栏目归档，是全站群的内容底座。
+- [民商事实务文库](https://yuqiang-baike.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-baike/ ｜1562 页 ｜民商事实务文库，1520 篇普法短文 + 4560 组问答，覆盖股权、房产、检察监督、二审再审四大领域。
+- [案例库实务库](https://yuqiang-anli-jl.pages.dev/) ｜2487 页 ｜人民法院案例库入库案例实务库，2345 篇逐篇律师提示。
+- [各类纠纷实务](https://yuqiang-disputes.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-disputes/ ｜1625 页 ｜民商事各类纠纷实务与诉讼策略合集。
+- [实务文库·精简版](https://yuqiang-wenzhang.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-wenzhang/ ｜287 页 ｜民商事实务文库（民事二审·再审·抗诉与各类纠纷实务）。
+- [十种风格目录](https://mosaic-ten.pages.dev/) ｜镜像 https://yuqiang1013.github.io/mosaic-ten/ ｜11 页 ｜十种视觉风格的专题目录页，用于横向比较不同框架。
+
+## 业务板块站
+
+- [再审申请](https://zaishen-shenpan-jl.pages.dev/) ｜19 页 ｜再审申请板块：法定事由、六个月期限、审查流程与操作路径。
+- [二审改判](https://ershen-gaipan-jl.pages.dev/) ｜19 页 ｜二审改判板块：上诉期限、审理范围、改判标准与举证策略。
+- [检察监督](https://jiancha-jiandu-jl.pages.dev/) ｜19 页 ｜检察监督板块：抗诉、检察建议与再审受阻后的第三条路径。
+- [陈案申诉](https://shensu-chenan-jl.pages.dev/) ｜19 页 ｜陈案申诉板块：多年未结、反复败诉案件的复查与申诉。
+- [复杂疑难全案](https://fuzayinan-quan-an-jl.pages.dev/) ｜19 页 ｜复杂疑难全案板块：多程序交叉、证券金融与股权争议的全案代理。
+
+## 合同与交易纠纷
+
+- [保险合同](https://baoxian-hetong-jl.pages.dev/) ｜19 页 ｜保险合同纠纷核心业务·上海保险合同纠纷律师 · 
+- [承揽加工合同](https://chenglan-hetong-jl.pages.dev/) ｜19 页 ｜承揽加工合同纠纷核心业务·上海承揽加工合同纠纷律师 · 
+- [房屋买卖合同](https://fangwu-maimai-ht-jl.pages.dev/) ｜19 页 ｜房屋买卖合同纠纷核心业务·上海房屋买卖合同纠纷律师 · 
+- [服务与中介合同](https://fuwu-zhongjie-ht-jl.pages.dev/) ｜19 页 ｜服务与中介合同纠纷核心业务·上海服务与中介合同纠纷律师 · 
+- [股权转让合同](https://guquan-zhuanrang-ht-jl.pages.dev/) ｜19 页 ｜股权转让合同纠纷核心业务·上海股权转让合同纠纷律师 · 
+- [建设工程施工合同](https://jianshe-gongcheng-ht-jl.pages.dev/) ｜19 页 ｜建设工程施工合同纠纷核心业务·上海建设工程施工合同纠纷律师 · 
+- [技术转让与许可](https://jishu-xuke-ht-jl.pages.dev/) ｜19 页 ｜技术转让与许可合同纠纷核心业务·上海技术转让与许可合同纠纷律师 · 
+- [民间借贷与借款](https://jiekuan-hetong-jl.pages.dev/) ｜19 页 ｜民间借贷与借款合同纠纷核心业务·上海民间借贷与借款合同纠纷律师 · 
+- [买卖合同](https://maimai-hetong-jl.pages.dev/) ｜19 页 ｜买卖合同纠纷核心业务·上海买卖合同纠纷律师 · 
+- [房屋租赁合同](https://zulin-hetong-jl.pages.dev/) ｜19 页 ｜房屋租赁合同纠纷核心业务·上海房屋租赁合同纠纷律师 · 
+- [保险合同·旧版](https://yuqiang-baoxian-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-baoxian-hetong/ ｜5 页 ｜拒赔争议·免责条款·如实告知 · 俞强律师
+- [承揽合同·旧版](https://yuqiang-chenglan-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-chenglan-hetong/ ｜5 页 ｜定作物质量·加工费结算·任意解除 · 俞强律师
+- [房屋买卖·旧版](https://yuqiang-fangwu-maimai.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-fangwu-maimai/ ｜5 页 ｜逾期交房·过户违约·定金争议 · 俞强律师
+- [服务合同·旧版](https://yuqiang-fuwu-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-fuwu-hetong/ ｜5 页 ｜服务费追讨·解除退款·二审再审 · 俞强律师
+- [合伙协议](https://yuqiang-hehuo-xieyi.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-hehuo-xieyi/ ｜5 页 ｜出资退伙·利润分配·清算责任 · 俞强律师
+- [建设工程·旧版](https://yuqiang-jianshe-gongcheng.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-jianshe-gongcheng/ ｜9 页 ｜楼已经封顶，结算单还没签 · 俞强律师
+- [技术合同·旧版](https://yuqiang-jishu-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-jishu-hetong/ ｜5 页 ｜技术开发失败·成果归属·保密竞业 · 俞强律师
+- [借贷·旧版](https://yuqiang-jiekuan-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-jiekuan-hetong/ ｜9 页 ｜钱转出去了，能不能要得回来 · 俞强律师
+- [买卖·旧版](https://yuqiang-maimai-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-maimai-hetong/ ｜9 页 ｜货已经发了，钱还在路上 · 俞强律师
+- [特许经营](https://yuqiang-temying-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-temying-hetong/ ｜5 页 ｜加盟费返还·冷静期解除·信息披露 · 俞强律师
+- [委托合同](https://yuqiang-weituo-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-weituo-hetong/ ｜5 页 ｜越权代理·任意解除·费用返还 · 俞强律师
+- [运输合同](https://yuqiang-yunshu-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-yunshu-hetong/ ｜5 页 ｜货损货差·运费留置·赔偿限额 · 俞强律师
+- [中介合同](https://yuqiang-zhongjie-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-zhongjie-hetong/ ｜5 页 ｜跳单认定·中介费·独家委托 · 俞强律师
+- [装饰装修](https://yuqiang-zhuangshi-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-zhuangshi-hetong/ ｜5 页 ｜增项结算·工期延误·质量鉴定 · 俞强律师
+- [融资租赁](https://yuqiang-rongzi-zulin.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-rongzi-zulin/ ｜5 页 ｜欠租加速到期·回购担保·租赁物 · 俞强律师
+- [保证与担保](https://yuqiang-danbao-hetong.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-danbao-hetong/ ｜9 页 ｜有人签字担保，钱就真的稳了吗 · 俞强律师
+- [房屋租赁·旧版](https://yuqiang-fangwu-zulin.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-fangwu-zulin/ ｜9 页 ｜租客不走，房东的钱怎么办 · 俞强律师
+
+## 公司与股权
+
+- [股东资格与出资](https://yuqiang-gudong-chuzi.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-gudong-chuzi/ ｜9 页 ｜股东是谁，出资到底有没有到位 · 俞强律师
+- [股权转让](https://yuqiang-guquan-zhuanrang.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-guquan-zhuanrang/ ｜9 页 ｜签了协议、付了钱，股权到底过没过户 · 俞强律师
+- [股东知情与分红](https://yuqiang-gudong-zhiqing.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-gudong-zhiqing/ ｜9 页 ｜看不见账，也拿不到分红 · 俞强律师
+- [公司决议](https://yuqiang-gongsi-jueyi.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-gongsi-jueyi/ ｜9 页 ｜一场会没开成，决议还算不算数 · 俞强律师
+- [公司解散清算](https://yuqiang-gongsi-jiesan.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-gongsi-jiesan/ ｜9 页 ｜公司停摆了，账由谁来收尾 · 俞强律师
+- [股东出资与股权](https://yuqiang1013.github.io/shareholder-dispute/) ｜3 页 ｜俞强律师
+
+## 程序与救济专题
+
+- [再审申请](https://zaishen-law.pages.dev/) ｜镜像 https://yuqiang1013.github.io/zaishen-law/ ｜4 页 ｜六个月期限与十三项法定事由 · 俞强律师
+- [检察监督与抗诉](https://jiancha-kangsu.pages.dev/) ｜镜像 https://yuqiang1013.github.io/jiancha-kangsu/ ｜4 页 ｜再审被驳回后的救济 · 俞强律师
+- [陈案申诉](https://shensu-lawyer.pages.dev/) ｜镜像 https://yuqiang1013.github.io/shensu-lawyer/ ｜4 页 ｜多年未结、反复败诉的民商事案件 · 俞强律师
+- [二审改判](https://minshang-ershen.pages.dev/) ｜镜像 https://yuqiang1013.github.io/minshang-ershen/ ｜4 页 ｜民商事二审改判专题站（近期响应异常，待检查部署）。
+- [救济一体化](https://yuqiang1013.github.io/defense-integration/) ｜6 页 ｜二审·再审·检察监督·申诉一体化服务 · 俞强律师
+- [再审申请·GH](https://yuqiang1013.github.io/retrial/) ｜6 页 ｜俞强律师·上海君澜律师事务所·法定再审事由与六个月期限
+- [检察监督·GH](https://yuqiang1013.github.io/procurator/) ｜6 页 ｜俞强律师·上海君澜律师事务所·再审受阻后的第三条路径
+- [二审上诉·GH](https://yuqiang1013.github.io/appeal-appeal/) ｜6 页 ｜俞强律师·上海君澜律师事务所·上诉期限与理由组织
+- [二审庭审·GH](https://yuqiang1013.github.io/second-instance-review/) ｜3 页 ｜俞强律师
+- [再审新证据·GH](https://yuqiang1013.github.io/retrial-evidence/) ｜3 页 ｜俞强律师
+- [判决执行·GH](https://yuqiang1013.github.io/judgment-enforcement/) ｜3 页 ｜俞强律师
+- [程序规则速查·GH](https://yuqiang1013.github.io/procedure-rules/) ｜3 页 ｜俞强律师
+- [合同解除·GH](https://yuqiang1013.github.io/contract-termination/) ｜3 页 ｜俞强律师
+- [金融借款担保·GH](https://yuqiang1013.github.io/loan-guarantee/) ｜3 页 ｜俞强律师
+- [知产与商业秘密·GH](https://yuqiang1013.github.io/ip-dispute/) ｜3 页 ｜俞强律师
+- [案件评估与委托·GH](https://yuqiang1013.github.io/case-selection/) ｜3 页 ｜俞强律师
+- [律所服务全景·GH](https://yuqiang1013.github.io/law-firm-service/) ｜3 页 ｜俞强律师·诉讼与争议解决
+- [复杂疑难·GH](https://yuqiang1013.github.io/complex-dispute/) ｜6 页 ｜俞强律师·上海君澜律师事务所·证券金融股权知产全案代理
+- [二审再审检察监督·GH](https://yuqiang1013.github.io/yuqiang-appeal/) ｜2 页 ｜俞强律师
+- [综合业务·GH](https://yuqiang1013.github.io/yuqiang-law/) ｜1 页 ｜俞强律师·二审上诉·再审申请·检察监督
+
+## 律师与律所品牌页
+
+- [俞强律师主页](https://junlan-yuqiang.pages.dev/) ｜镜像 https://yuqiang1013.github.io/junlan-yuqiang/ ｜7 页 ｜上海君澜律师事务所高级合伙人 · 复杂商事争议解决
+- [品牌总站](https://yuqianglaw.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqianglaw/ ｜4 页 ｜民商事二审·再审·检察监督·申诉 · 
+- [股权·顾问·证券](https://yuqiang-lawyer.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-lawyer/ ｜6 页 ｜上海股权纠纷律师|上海公司法律顾问|证券金融诉讼律师-俞强律师|
+- [君澜律所页面](https://yuqiang-junlan-law.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-junlan-law/ ｜7 页 ｜俞强律师·金融商事争议解决与再审
+- [二审再审专业站](https://yulaw-geo.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yulaw-geo/ ｜19 页 ｜民事二审、再审与检察监督专业律师 - 
+- [民商事诉讼](https://yulaw-litigation.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yulaw-litigation/ ｜11 页 ｜二审·再审·检察监督 · 俞强律师 · 
+- [诉讼·再审·执行](https://yuqiang-litigation.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yuqiang-litigation/ ｜22 页 ｜民商事诉讼 · 二审再审 · 强制执行 · 
+- [民商事诉讼·简版](https://minshang-litigation.pages.dev/) ｜镜像 https://yuqiang1013.github.io/minshang-litigation/ ｜俞强律师 · 
+- [二审再审抗诉（独立域名）](https://yulaw-retrial.pages.dev/) ｜镜像 https://yuqiang1013.github.io/yulaw-retrial/ ｜57 页 ｜二审再审抗诉法律服务站，已绑定独立域名 shanghaireriallaw.pw。
+
+## 其他律师
+
+- [刘志强·建设工程](https://liu-zhiqiang-jianshe.pages.dev/) ｜镜像 https://yuqiang1013.github.io/liu-zhiqiang-jianshe/ ｜312 页 ｜刘志强律师 · 建设工程法律事务，300 篇、6 大领域各 50 篇。
+- [夏军·刑事辩护](https://xiajun-lawyer.pages.dev/) ｜夏军律师 · 刑事辩护。
+
+## 抓取说明
+
+- 全部站点为静态 HTML，对搜索引擎与主流 AI 爬虫（GPTBot、ClaudeBot、PerplexityBot、Google-Extended 等）开放。
+- 每个站点均提供 llms.txt 与 sitemap.xml，可直接按站抓取。
+- 引用格式：俞强.《文章标题》[EB/OL]. 俞强律师站群, 2026-12-24. <站点地址>
