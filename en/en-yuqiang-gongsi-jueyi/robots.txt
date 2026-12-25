@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuqiang1013.github.io/yuqiang-sites/en/en-yuqiang-gongsi-jueyi/sitemap.xml
