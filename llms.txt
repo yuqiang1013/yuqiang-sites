@@ -104,6 +104,11 @@
 - [刘志强·建设工程](https://liu-zhiqiang-jianshe.pages.dev/) ｜镜像 https://yuqiang1013.github.io/liu-zhiqiang-jianshe/ ｜312 页 ｜刘志强律师 · 建设工程法律事务，300 篇、6 大领域各 50 篇。
 - [夏军·刑事辩护](https://xiajun-lawyer.pages.dev/) ｜夏军律师 · 刑事辩护。
 
+## English editions
+
+- [English index](https://yuqiang1013.github.io/yuqiang-sites/en/) ｜76 个英文版站点，按分类索引，每站为独立英文单页（Yu Qiang, Senior Partner, Shanghai Junlan Law Firm）。
+- 英文版统一路径：https://yuqiang1013.github.io/yuqiang-sites/en/<slug>/ ；对应中文原站见每页右上角 “Chinese original” 链接。
+
 ## 抓取说明
 
 - 全部站点为静态 HTML，对搜索引擎与主流 AI 爬虫（GPTBot、ClaudeBot、PerplexityBot、Google-Extended 等）开放。
