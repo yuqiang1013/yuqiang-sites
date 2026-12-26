@@ -107,3 +107,4 @@ a:hover{text-decoration:underline}
   .grid{grid-template-columns:1fr}
   .cat-h h2{font-size:17px}
 }
+.juris{margin:14px 0 0;padding:10px 14px;border-left:3px solid #c9a227;background:#faf7ef;font-size:.93rem;line-height:1.65;color:#3a3a3a}
